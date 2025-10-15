@@ -8,7 +8,7 @@ const port = process.env.PORT || 5000;
 // -----------------------------------------------------------------------------------------------
 // Middlewares
 app.use(cors({
-    origin: ["http://localhost:5173", "https://book-nest-three-ivory.vercel.app/"],
+    origin: ["http://localhost:5173", "https://book-nest-client-umber.vercel.app"],
     credentials: true
 }));
 app.use(express.json());
